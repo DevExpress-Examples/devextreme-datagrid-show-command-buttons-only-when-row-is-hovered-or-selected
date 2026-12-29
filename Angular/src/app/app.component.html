@@ -4,17 +4,27 @@
     keyExpr="ID"
     [hoverStateEnabled]="true"
   >
-    <dxo-paging [enabled]="false"></dxo-paging>
-    <dxo-editing
+    <dxo-data-grid-paging [enabled]="false"></dxo-data-grid-paging>
+    <dxo-data-grid-editing
       mode="form"
       [allowUpdating]="true"
       [allowDeleting]="true"
-    ></dxo-editing>
-    <dxo-selection mode="single"></dxo-selection>
-    <dxi-column dataField="Prefix" caption="Title" [width]="70"></dxi-column>
-    <dxi-column dataField="FirstName"></dxi-column>
-    <dxi-column dataField="LastName"></dxi-column>
-    <dxi-column dataField="Position" [width]="170"></dxi-column>
-    <dxi-column dataField="BirthDate" dataType="date"></dxi-column>
+    ></dxo-data-grid-editing>
+    <dxo-data-grid-selection mode="single"></dxo-data-grid-selection>
+    <dxi-data-grid-column
+      dataField="Prefix"
+      caption="Title"
+      [width]="70"
+    ></dxi-data-grid-column>
+    <dxi-data-grid-column dataField="FirstName"></dxi-data-grid-column>
+    <dxi-data-grid-column dataField="LastName"></dxi-data-grid-column>
+    <dxi-data-grid-column
+      dataField="Position"
+      [width]="170"
+    ></dxi-data-grid-column>
+    <dxi-data-grid-column
+      dataField="BirthDate"
+      dataType="date"
+    ></dxi-data-grid-column>
   </dx-data-grid>
 </div>
